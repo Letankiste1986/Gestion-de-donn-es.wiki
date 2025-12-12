@@ -2,7 +2,6 @@
 classDiagram
     %% --- CLASSES ABSTRAITES ---
     class Personne {
-        <<Abstract>>
         -id: int
         -nom: String
         -prenom: String
@@ -12,7 +11,6 @@ classDiagram
     }
 
     class BienImmobilier {
-        <<Abstract>>
         -id_bien: int
         -adresse: String
         -prix_demande: Float
