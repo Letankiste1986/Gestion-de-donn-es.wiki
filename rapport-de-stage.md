@@ -52,15 +52,13 @@ J'ai choisi cette entreprise pour plusieurs raisons :
 - J'ai déja eu l'occasion d'effectuer un stage de découverte chez Apik au cours de l'été 2025. J'y avais suivi Jean-Denis, l'administrateur de la société, dans sont quotidien afin de comprendre le fonctionnement d'une entreprise de développement. Cela m'a permis de comprendre comment était le workflow et l'importance de séparer un projet en taches individuelles plus courtes pour être plus efficace. J'avais également eu l'occasion d'effectuer un test donné a chaque stagiaire afin d'évaluer ces compétences, que j'avais réussi.
  
 ### 1.1 Ce que j'attendais de ce stage
- 
-> *Consigne : mélange les attentes de l'école et les tiennes. Recopie-les ensuite à l'identique dans la conclusion.*
- 
+
 Avant de commencer, je m'étais fixé les attentes suivantes :
- 
-1. [Attente 1 : p. ex. découvrir le fonctionnement d'une entreprise]
-2. [Attente 2 : p. ex. mettre en pratique les acquis de ma formation]
-3. [Attente 3 : p. ex. gagner en autonomie et travailler en équipe]
-4. [Attente 4 : p. ex. préciser mon projet professionnel]
+
+1. **Découvrir le fonctionnement d'une entreprise du secteur web :** comprendre comment une agence s'organise au quotidien et comment un projet avance, de la demande à la livraison.
+2. **Mettre en pratique et approfondir mes compétences techniques :** appliquer les acquis de ma formation à des projets réels et apprendre à utiliser de nouveaux outils professionnels.
+3. **Gagner en autonomie :** me voir confier des tâches de plus en plus complexes, jusqu'à pouvoir mener un développement par moi-même.
+4. **Préciser mon projet professionnel :** vérifier si le métier de développeur backend me correspond et dans quel type d'entreprise j'aimerais évoluer.
  
 ### 1.2 Plan du rapport
  
