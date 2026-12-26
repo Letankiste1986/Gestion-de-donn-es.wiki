@@ -134,40 +134,34 @@ Pour le développement, je disposais d'un abonnement à Cursor, un éditeur de c
 Je travaillais principalement en présentiel, avec un recours ponctuel au télétravail lorsque je ne pouvais pas me rendre sur place.
  
 ## 3. Vue d'ensemble des tâches
- 
-> *Consigne : 2 à 3 pages. Reste général ici : le détail vient à la section suivante.*
- 
+
+Cette section présente l'ensemble des tâches réalisées pendant mon stage, d'abord par type, puis dans l'ordre chronologique. Les plus importantes sont détaillées dans la section 4.
+
 ### 3.1 Types de tâches
- 
-> *Consigne : regroupe tes tâches en 3 à 5 catégories. Les pourcentages sont des exemples : une estimation honnête suffit, et le total doit faire 100.*
- 
-| Type | Exemples | Part du temps |
-|---|---|---:|
-| [Type 1] | [Exemples de tâches] | 40 % |
-| [Type 2] | [Exemples de tâches] | 30 % |
-| [Type 3] | [Exemples de tâches] | 20 % |
-| [Type 4] | [Exemples de tâches] | 10 % |
- 
-### 3.2 Planning du stage
- 
-> *Consigne : une ligne par semaine. Pour un stage long, regroupe par quinzaine ou par mois.*
- 
-| Semaine | Dates | Tâches réalisées | Type |
-|---:|---|---|---|
-| 1 | [jj/mm–jj/mm] | [Accueil, découverte de l'équipe et des outils] | [Type] |
-| 2 | [jj/mm–jj/mm] | [Tâches] | [Type] |
-| 3 | [jj/mm–jj/mm] | [Tâches] | [Type] |
-| 4 | [jj/mm–jj/mm] | [Tâches] | [Type] |
-| 5 | [jj/mm–jj/mm] | [Tâches] | [Type] |
-| 6 | [jj/mm–jj/mm] | [Tâches, clôture et transmission] | [Type] |
- 
+
+Mes tâches peuvent être regroupées en quatre catégories.
+
+**Le développement de modules** a constitué le cœur de mon stage et représenté environ [XX] % de mon temps. J'ai d'abord modifié des modules existants, comme le module « Promotion », puis développé un nouveau module, « Documentation ». Ce travail comprenait la préparation des plans de développement, ainsi que le contrôle et la validation du code produit avec l'aide de l'intelligence artificielle.
+
+**Les tests** ont occupé environ [XX] % de mon temps. Avant de remettre mon travail, je vérifiais que chaque fonctionnalité répondait bien au besoin de départ, en reproduisant des situations concrètes d'utilisation, par exemple [exemple de situation testée].
+
+**Les corrections et les améliorations** ont représenté environ [XX] % de mon temps. Après chaque vérification de ma responsable, j'apportais les changements demandés, comme [exemple de correction], avant de passer à l'étape suivante.
+
+**L'apprentissage et les échanges avec l'équipe** ont occupé les [XX] % restants. J'ai dû me familiariser avec Pimcore et avec les méthodes de travail d'Apik, surtout au début du stage. Cette catégorie comprend aussi les réunions au cours desquelles je recevais mes consignes et les retours sur mon travail.
+
+### 3.2 Déroulement du stage
+
+Mon stage s'est déroulé du [date] au [date] et peut être divisé en trois grandes périodes.
+
+**La prise en main ([date] – [date]).** Les premiers jours ont été consacrés à la découverte de l'équipe, des outils et du fonctionnement des modules. J'ai ensuite reçu ma première mission : apporter des modifications simples au module « Promotion », notamment [exemple de modification]. Elle m'a permis de comprendre comment un module est construit avant d'aborder des tâches plus exigeantes.
+
+**La montée en complexité ([date] – [date]).** Une fois ces bases acquises, j'ai travaillé sur [module ou produit], pour lequel j'ai [tâche réalisée]. J'ai également contribué à [autre module ou produit]. Je passais régulièrement d'un produit à l'autre : pendant que ma responsable vérifiait une remise, j'avançais sur un autre développement.
+
+**Le développement en autonomie ([date] – [date]).** La dernière partie du stage a été consacrée au module « Documentation », qui permet de [utilité du module en une phrase]. J'ai pris en charge ce développement, de la préparation du plan jusqu'aux tests. Le stage s'est terminé par [remise finale, présentation, transmission du travail].
+
 ### 3.3 Évolution au fil du stage
- 
-> *Consigne : en un paragraphe, comment tes tâches et ton autonomie ont-elles évolué entre le début et la fin ?*
- 
-[Texte à compléter.]
- 
----
+
+Entre le début et la fin du stage, mes responsabilités ont nettement évolué. Au départ, je réalisais des modifications limitées, en suivant pas à pas les consignes reçues. À mesure que je comprenais mieux Pimcore et les modules, les tâches confiées sont devenues plus complexes et j'ai pu prendre davantage d'initiatives, par exemple [décision ou proposition personnelle]. Le module « Documentation » illustre cette progression : là où j'adaptais au début le travail des autres, j'ai terminé mon stage en prenant en charge un module complet.
  
 ## 4. Les tâches qui m'ont pris le plus de temps
  
